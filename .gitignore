@@ -1,0 +1,19 @@
+# Deny new files by default. Add reviewed source files explicitly.
+/*
+!/.gitignore
+!/README.md
+!/使用说明.md
+!/requirements.txt
+!/app.py
+!/clean.py
+!/cuts.py
+!/detect.py
+!/media.py
+!/mux.py
+!/render.py
+!/templates.py
+!/test_tool.py
+!/verify.py
+!/启动去广告.cmd
+!/仅检测.cmd
+!/环境检查.cmd
